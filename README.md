@@ -1,6 +1,6 @@
 # Premium Launcher Updates
 
-Official auto-update packages for **Premium Launcher**.
+Official packages for **Premium Launcher**.
 
 **Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).**
 
@@ -8,4 +8,10 @@ Official auto-update packages for **Premium Launcher**.
 - Code signing: https://github.com/eraykoka/Premium-Launcher/blob/main/documentation/CODE_SIGNING.md
 - Privacy: https://github.com/eraykoka/Premium-Launcher/blob/main/documentation/PRIVACY.md
 
-Download the latest release assets below (PremiumLauncher-Update.zip + update-manifest.json).
+## Assets
+
+| File | Use |
+|------|-----|
+| `PremiumLauncher-Setup.exe` | Full installer (new installs) |
+| `PremiumLauncher-Update.zip` | In-app auto-update |
+| `update-manifest.json` | Update metadata (SHA-256) |
