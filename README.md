@@ -1,17 +1,26 @@
-# Premium Launcher Updates
+# Premium Launcher Downloads
 
-Official packages for **Premium Launcher**.
+Official public distribution channel for **Premium Launcher**.
 
-**Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).**
+This repository contains release artifacts only. The application source is proprietary and kept in a private repository.
 
-- Source: https://github.com/eraykoka/Premium-Launcher
-- Code signing: https://github.com/eraykoka/Premium-Launcher/blob/main/documentation/CODE_SIGNING.md
-- Privacy: https://github.com/eraykoka/Premium-Launcher/blob/main/documentation/PRIVACY.md
+## Release assets
 
-## Assets
+| File | Purpose |
+|---|---|
+| `PremiumLauncher-Setup.exe` | Full Windows installer |
+| `PremiumLauncher-Update.zip` | In-app update package |
+| `update-manifest.json` | Version metadata and SHA-256 integrity |
+| `PremiumLauncher-Setup.SHA256.txt` | Installer checksum |
+| `release-trust-report.json` | Automated release trust audit |
 
-| File | Use |
-|------|-----|
-| `PremiumLauncher-Setup.exe` | Full installer (new installs) |
-| `PremiumLauncher-Update.zip` | In-app auto-update |
-| `update-manifest.json` | Update metadata (SHA-256) |
+## Trust
+
+- Release artifacts are scanned with Microsoft Defender before publication.
+- The launcher verifies update packages against the published SHA-256 manifest.
+- Current builds may be unsigned; Windows SmartScreen reputation is separate from malware scanning.
+- Download only from releases published in this repository.
+
+## Privacy and support
+
+Premium Launcher stores player profiles and account data locally. Never share logs containing account or server information in public issues.
