@@ -1,26 +1,33 @@
-# Premium Launcher Downloads
+# Premium Launcher Updates
 
-Official public distribution channel for **Premium Launcher**.
+Public auto-update + Setup channel for **Premium Launcher**.
 
-This repository contains release artifacts only. The application source is proprietary and kept in a private repository.
+## Latest
 
-## Release assets
+- Release: https://github.com/eraykoka/premium-launcher-updates/releases/latest
+- Prefer **`PremiumLauncher-Setup.exe`** for friends
+- In-app updates use `update-manifest.json` + SHA-256
+
+## Trust / browser “Virüs algılandı”
+
+Builds are currently **unsigned** (no Authenticode certificate). Edge/Chrome “virus detected” or SmartScreen warnings are usually **low file reputation**, not a Microsoft Defender malware detection on the published EXEs.
+
+Each release includes:
+
+- `release-trust-report.json` — local Defender scan results (`clean`) + SHA-256
+- `PremiumLauncher-Setup.SHA256.txt` — Setup integrity
+
+If Windows shows SmartScreen: **More info → Run anyway**.  
+Microsoft false-positive form: https://www.microsoft.com/en-us/wdsi/filesubmission
+
+Removing the warning for everyone requires a trusted code-signing certificate (see project DEC-020). Auto-update integrity does **not** require that certificate — SHA-256 already protects the channel.
+
+## Assets (every Latest release)
 
 | File | Purpose |
-|---|---|
-| `PremiumLauncher-Setup.exe` | Full Windows installer |
-| `PremiumLauncher-Update.zip` | In-app update package |
-| `update-manifest.json` | Version metadata and SHA-256 integrity |
-| `PremiumLauncher-Setup.SHA256.txt` | Installer checksum |
-| `release-trust-report.json` | Automated release trust audit |
-
-## Trust
-
-- Release artifacts are scanned with Microsoft Defender before publication.
-- The launcher verifies update packages against the published SHA-256 manifest.
-- Current builds may be unsigned; Windows SmartScreen reputation is separate from malware scanning.
-- Download only from releases published in this repository.
-
-## Privacy and support
-
-Premium Launcher stores player profiles and account data locally. Never share logs containing account or server information in public issues.
+|------|---------|
+| `PremiumLauncher-Setup.exe` | Versionless installer |
+| `PremiumLauncher-Setup.SHA256.txt` | Setup hash |
+| `PremiumLauncher-Update.zip` | Auto-update payload |
+| `update-manifest.json` | Version / URL / sha256 |
+| `release-trust-report.json` | Defender + Authenticode evidence |
